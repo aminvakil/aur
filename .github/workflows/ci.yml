@@ -46,7 +46,12 @@ jobs:
         run: if [ ! -d "${{ matrix.pkg }}" ]; then exit 1; fi
 
       - name: Pull devel image.
-        run: docker pull quay.io/aminvakil/archlinux:devel
+        run: |
+          for delay in 0 15 30 60 120; do
+            sleep "$delay"
+            docker pull quay.io/aminvakil/archlinux:devel && exit 0
+          done
+          exit 1
 
       - name: Run a container of devel image and mount package on it.
         run: |
@@ -106,7 +111,12 @@ jobs:
           persist-credentials: false
 
       - name: Pull base image.
-        run: docker pull quay.io/aminvakil/archlinux:latest
+        run: |
+          for delay in 0 15 30 60 120; do
+            sleep "$delay"
+            docker pull quay.io/aminvakil/archlinux:latest && exit 0
+          done
+          exit 1
 
       - name: Run a container of base image and mount repository on it.
         run: |
