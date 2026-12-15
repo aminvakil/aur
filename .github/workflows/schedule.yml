@@ -37,6 +37,7 @@ jobs:
           - pkg: dpyproxy
           - pkg: dstp
           - pkg: dstp-git
+          - pkg: freehand
           - pkg: gnome-shell-extension-dash-to-dock-git
           - pkg: gnome-shell-extension-public-ip-git
           - pkg: gnome-shell-extension-workspace-matrix
@@ -44,6 +45,7 @@ jobs:
           # - pkg: google-tsunami-security-scanner-git
           - pkg: google-tsunami-security-scanner-plugins-git
           - pkg: hadolint
+          - pkg: hyperframes
           - pkg: jmeter-plugins-manager
           - pkg: loreai
           - pkg: loreai-pi
