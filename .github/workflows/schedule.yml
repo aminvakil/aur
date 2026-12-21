@@ -57,6 +57,8 @@ jobs:
           - pkg: opkssh-git
           - pkg: paqet
           - pkg: pi
+          - pkg: pi-env
+          - pkg: pi-roam
           - pkg: prometheus-snmp-exporter-git
           - pkg: python-bandcamp-api-git
           - pkg: python-datastar-py
