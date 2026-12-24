@@ -56,7 +56,7 @@ jobs:
           - pkg: opkssh-bin
           - pkg: opkssh-git
           - pkg: paqet
-          - pkg: pi-coding-agent
+          - pkg: pi
           - pkg: pi-env
           - pkg: pi-roam
           - pkg: prometheus-snmp-exporter-git
